@@ -1,33 +1,45 @@
-<p align="center">
-  <img src="docs/banner.en.svg" alt="FixError · releases — FixError VPN client builds and docs" width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases"><img alt="release" src="https://img.shields.io/github/v/release/3APA3A-3AHO3A/FixError-releases?include_prereleases&label=release&color=1f6feb"></a>
-  <img alt="platforms" src="https://img.shields.io/badge/platforms-Android-3fb950">
-  <a href="https://github.com/3APA3A-3AHO3A/FixError-core"><img alt="core" src="https://img.shields.io/badge/core-Prizrak--Core-8957e5"></a>
-</p>
+<img src="docs/logo.png" width="112" alt="FixError">
 
-<p align="center">
-  <a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases">⬇️ Download</a> &nbsp;·&nbsp; <a href="https://fixerror-app.gitbook.io/docs/en">📖 Docs</a> &nbsp;·&nbsp; <a href="https://github.com/3APA3A-3AHO3A/FixError-core">🧩 Core</a> &nbsp;·&nbsp; <a href="README.md">🇷🇺 Русский</a>
-</p>
+# FixError
 
-This is where builds of the **FixError** VPN client are released, together with its documentation for users, Remnawave providers and developers.
+A VPN client for Remnawave subscriptions. Paste the link, tap Connect.
 
-> [!TIP]
-> **How to install.** Open [releases](https://github.com/3APA3A-3AHO3A/FixError-releases/releases), download an APK (`arm64` fits almost every phone), install it, paste your subscription link and tap “Connect”.
+[Русский](README.md) · [Docs](https://fixerror-app.gitbook.io/docs/en) · [Core](https://github.com/3APA3A-3AHO3A/FixError-core)
 
-## What's here
+<br>
 
-| | |
-|---|---|
-| ⬇️ **Releases** | Android APKs: `arm64`, `armv7` for older phones, `x86_64` for the emulator |
-| 📖 **Docs** | [fixerror-app.gitbook.io/docs/en](https://fixerror-app.gitbook.io/docs/en), source in the `gitbook/` folder (RU and EN): install guide, subscription headers for providers, how the app works |
+<a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/android-test"><img alt="Download for Android" src="https://img.shields.io/badge/Android-download%20APK-0FB37A?style=for-the-badge&logo=android&logoColor=white"></a>
+&nbsp;
+<img alt="Windows coming soon" src="https://img.shields.io/badge/Windows-coming%20soon-3d4450?style=for-the-badge">
 
-## Core
+<br><br>
 
-The app runs the [Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core) core as a separate process. The core source with our patches, its builds and the GPL-3.0 license live in [FixError-core](https://github.com/3APA3A-3AHO3A/FixError-core).
+<img src="docs/screens/home-dark.png" width="30%" alt="Home">
+&nbsp;
+<img src="docs/screens/servers-dark.png" width="30%" alt="Servers">
+&nbsp;
+<img src="docs/screens/settings-dark.png" width="30%" alt="Settings">
+
+</div>
+
+## Install
+
+1. Download the APK from the [test build](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/android-test). `arm64` fits almost every phone.
+2. Install it, paste the subscription link from your provider and tap Connect.
+
+Requires Android 7 or newer. This is a test build that updates with every change.
+
+## Features
+
+- **Your provider's look:** name, logo, traffic, expiry, announcements and support buttons.
+- **Modern core** [Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core): VLESS REALITY, XHTTP, Hysteria2.
+- **Servers with ping,** split tunneling, a quick settings tile, light and dark themes.
+- **Only your provider:** no analytics, no ads, no servers of our own.
+
+For providers: the subscription headers the app understands are listed in the [docs](https://fixerror-app.gitbook.io/docs/en/for-providers/headers).
 
 ## License
 
-The FixError app is closed software, all rights reserved. The core is a separate GPL-3.0 program, see [FixError-core](https://github.com/3APA3A-3AHO3A/FixError-core).
+The FixError app is closed source, all rights reserved. The core is distributed separately under GPL-3.0, its source is in [FixError-core](https://github.com/3APA3A-3AHO3A/FixError-core).

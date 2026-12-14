@@ -1,33 +1,45 @@
-<p align="center">
-  <img src="docs/banner.svg" alt="FixError · релизы — сборки VPN-клиента FixError и документация" width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases"><img alt="release" src="https://img.shields.io/github/v/release/3APA3A-3AHO3A/FixError-releases?include_prereleases&label=release&color=1f6feb"></a>
-  <img alt="platforms" src="https://img.shields.io/badge/platforms-Android-3fb950">
-  <a href="https://github.com/3APA3A-3AHO3A/FixError-core"><img alt="core" src="https://img.shields.io/badge/core-Prizrak--Core-8957e5"></a>
-</p>
+<img src="docs/logo.png" width="112" alt="FixError">
 
-<p align="center">
-  <a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases">⬇️ Скачать</a> &nbsp;·&nbsp; <a href="https://fixerror-app.gitbook.io/docs">📖 Документация</a> &nbsp;·&nbsp; <a href="https://github.com/3APA3A-3AHO3A/FixError-core">🧩 Ядро</a> &nbsp;·&nbsp; <a href="README.en.md">🇬🇧 English</a>
-</p>
+# FixError
 
-Здесь выходят сборки VPN-клиента **FixError** и лежит его документация: для пользователей, провайдеров на Remnawave и разработчиков.
+VPN-клиент для подписок Remnawave. Вставили ссылку, нажали «Подключить».
 
-> [!TIP]
-> **Как установить.** Откройте [релизы](https://github.com/3APA3A-3AHO3A/FixError-releases/releases), скачайте APK (`arm64` подходит почти всем телефонам), установите, вставьте ссылку на подписку и нажмите «Подключить».
+[English](README.en.md) · [Документация](https://fixerror-app.gitbook.io/docs) · [Ядро](https://github.com/3APA3A-3AHO3A/FixError-core)
 
-## Что здесь
+<br>
 
-| | |
-|---|---|
-| ⬇️ **Релизы** | APK для Android: `arm64`, `armv7` для старых телефонов, `x86_64` для эмулятора |
-| 📖 **Документация** | [fixerror-app.gitbook.io/docs](https://fixerror-app.gitbook.io/docs), исходники в папке `gitbook/` (RU и EN): установка, заголовки подписки для провайдеров, устройство приложения |
+<a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/android-test"><img alt="Скачать для Android" src="https://img.shields.io/badge/Android-скачать%20APK-0FB37A?style=for-the-badge&logo=android&logoColor=white"></a>
+&nbsp;
+<img alt="Windows скоро" src="https://img.shields.io/badge/Windows-скоро-3d4450?style=for-the-badge">
 
-## Ядро
+<br><br>
 
-Приложение запускает ядро [Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core) отдельным процессом. Исходники ядра с нашими правками, сборки и лицензия GPL-3.0 лежат в [FixError-core](https://github.com/3APA3A-3AHO3A/FixError-core).
+<img src="docs/screens/home-dark.png" width="30%" alt="Главный экран">
+&nbsp;
+<img src="docs/screens/servers-dark.png" width="30%" alt="Выбор сервера">
+&nbsp;
+<img src="docs/screens/settings-dark.png" width="30%" alt="Настройки">
+
+</div>
+
+## Установка
+
+1. Скачайте APK из [тестовой сборки](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/android-test). Почти всем телефонам подходит `arm64`.
+2. Установите, вставьте ссылку на подписку от провайдера и нажмите «Подключить».
+
+Нужен Android 7 или новее. Сейчас это тестовая сборка: она обновляется с каждым изменением.
+
+## Возможности
+
+- **Подписка как у провайдера:** название, логотип, трафик, срок, объявления и кнопки поддержки.
+- **Современное ядро** [Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core): VLESS REALITY, XHTTP, Hysteria2.
+- **Серверы с пингом,** раздельный туннель, плитка в шторке, светлая и тёмная тема.
+- **Только ваш провайдер:** без аналитики, рекламы и своих серверов.
+
+Провайдерам: какие заголовки подписки понимает приложение, описано в [документации](https://fixerror-app.gitbook.io/docs/provaideram/headers).
 
 ## Лицензия
 
-Приложение FixError — закрытая программа, все права защищены. Ядро — отдельная программа под GPL-3.0, см. [FixError-core](https://github.com/3APA3A-3AHO3A/FixError-core).
+Приложение FixError закрытое, все права защищены. Ядро распространяется отдельно под GPL-3.0, его исходники в [FixError-core](https://github.com/3APA3A-3AHO3A/FixError-core).
