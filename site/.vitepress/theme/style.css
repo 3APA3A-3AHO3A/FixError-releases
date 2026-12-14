@@ -5,10 +5,9 @@
   --vp-c-brand-2: #3fc6ff;
   --vp-c-brand-3: #2f6bff;
   --vp-c-brand-soft: rgba(47, 140, 255, 0.16);
-  --vp-home-hero-name-color: transparent;
-  --vp-home-hero-name-background: linear-gradient(120deg, #2f6bff 10%, #3fc6ff);
-  --vp-home-hero-image-background-image: linear-gradient(-45deg, #2f6bff 50%, #3fc6ff 50%);
-  --vp-home-hero-image-filter: blur(56px);
+  --vp-home-hero-name-color: var(--vp-c-brand-1);
+  --vp-home-hero-image-background-image: none;
+  --vp-home-hero-image-filter: none;
 }
 
 .dark {

@@ -14,6 +14,7 @@ FixError — бесплатный клиент для подписок **в фо
 2. В ответе есть заголовки `subscription-userinfo`, `profile-title`, `support-url` — [заголовки](/providers/headers).
 3. В шаблоне понятные названия групп и серверов с флагами — [шаблон mihomo](/providers/template).
 4. На странице подписки есть кнопка «Добавить в FixError» — [ссылки для импорта](/providers/deep-links).
+5. По желанию: оформление, запреты и уведомления — [управление настройками](/providers/control), [объявления и уведомления](/providers/notifications).
 
 ::: tip Уже работаете с Clash Meta, FlClash или Mihomo Party?
 Тогда FixError, скорее всего, заработает без изменений: он запрашивает подписку как обычный клиент mihomo.
