@@ -1,6 +1,6 @@
 # Core and patches
 
-FixError uses **[Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core)**, a mihomo-based core with XHTTP, post-quantum key exchange in uTLS and REALITY. The core is GPL-3.0, so its source and our patches are public in this repository.
+FixError uses **[Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core)**, a mihomo-based core with XHTTP, post-quantum key exchange in uTLS and REALITY. The core is GPL-3.0, so its source and our patches are public in a separate repository, [FixError-core](https://github.com/3APA3A-3AHO3A/FixError-core). Its builds are released there too.
 
 ## Repository layout
 
@@ -24,8 +24,8 @@ Core releases are named `core-v<Prizrak-Core version>-fx<revision>`, for example
 ## Build it yourself
 
 ```bash
-git clone https://github.com/3APA3A-3AHO3A/FixError-releases
-cd FixError-releases
+git clone https://github.com/3APA3A-3AHO3A/FixError-core
+cd FixError-core
 ./scripts/build-core.sh out   # binaries land in ./out
 ```
 

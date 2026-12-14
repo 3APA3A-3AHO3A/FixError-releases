@@ -1,8 +1,8 @@
 # Ядро и правки
 
-FixError использует **[Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core)** — ядро на основе mihomo с поддержкой XHTTP, постквантового обмена ключами в uTLS и REALITY. Лицензия ядра — GPL-3.0, поэтому его исходники и наши правки открыты в этом репозитории.
+FixError использует **[Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core)** — ядро на основе mihomo с поддержкой XHTTP, постквантового обмена ключами в uTLS и REALITY. Лицензия ядра — GPL-3.0, поэтому его исходники и наши правки открыты в отдельном репозитории [FixError-core](https://github.com/3APA3A-3AHO3A/FixError-core). Там же выходят его сборки.
 
-## Что лежит в репозитории
+## Что лежит в FixError-core
 
 | Путь | Что это |
 | --- | --- |
@@ -24,8 +24,8 @@ FixError использует **[Prizrak-Core](https://github.com/legiz-ru/Prizr
 ## Собрать самому
 
 ```bash
-git clone https://github.com/3APA3A-3AHO3A/FixError-releases
-cd FixError-releases
+git clone https://github.com/3APA3A-3AHO3A/FixError-core
+cd FixError-core
 ./scripts/build-core.sh out   # бинарники появятся в папке out
 ```
 
