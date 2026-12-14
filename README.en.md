@@ -24,7 +24,7 @@ The open part of the **[FixError](https://github.com/3APA3A-3AHO3A/FixError-APP)
 | | |
 |---|---|
 | 🧩 **Core** | [Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core), a mihomo fork, pinned by tag and commit |
-| 🛠️ **Our patches** | `patches/` folder, currently none |
+| 🛠️ **Our patches** | `patches/` folder: Android TUN without reading the system package list |
 | 📦 **Builds** | Android (arm64, armv7, x86_64), Windows (x64, arm64), Linux (x64) in `core-…` releases |
 | 📜 **Source** | full source archive in every release, exactly what the binaries are built from |
 

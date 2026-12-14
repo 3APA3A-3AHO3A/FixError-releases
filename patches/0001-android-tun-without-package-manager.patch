@@ -1,0 +1,32 @@
+From 260090efb82d05523194e2ee8320895818ad1f88 Mon Sep 17 00:00:00 2001
+From: FixError <noreply@github.com>
+Date: Mon, 14 Dec 2026 14:57:15 +0000
+Subject: [PATCH] sing_tun(android): skip package manager when no package rules
+
+Reading /data/system/packages.xml fails for ordinary apps, so the TUN
+listener never starts when the TUN fd comes from VpnService
+(tun.file-descriptor) and no include/exclude-package is set.
+---
+ listener/sing_tun/server_android.go | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+diff --git a/listener/sing_tun/server_android.go b/listener/sing_tun/server_android.go
+index f180bd3..084c64d 100644
+--- a/listener/sing_tun/server_android.go
++++ b/listener/sing_tun/server_android.go
+@@ -47,6 +47,12 @@ func getPackageManager() (tun.PackageManager, error) {
+ }
+ 
+ func (l *Listener) buildAndroidRules(tunOptions *tun.Options) error {
++	if len(tunOptions.IncludePackage) == 0 && len(tunOptions.ExcludePackage) == 0 {
++		// No per-package rules: skip the package manager. It reads
++		// /data/system/packages.xml, which ordinary (non-root) apps cannot read,
++		// e.g. when the TUN comes from VpnService via file-descriptor.
++		return nil
++	}
+ 	packageManager, err := getPackageManager()
+ 	if err != nil {
+ 		return err
+-- 
+2.43.0
+
