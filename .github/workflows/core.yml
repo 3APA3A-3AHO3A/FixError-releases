@@ -41,7 +41,7 @@ jobs:
           cfg="$(mktemp -d)"
           printf '%s\n' 'mixed-port: 0' 'external-controller: 127.0.0.1:19090' \
             'tun: {enable: true, stack: gvisor, file-descriptor: 3, auto-route: false, auto-detect-interface: false}' \
-            'proxies: []' 'rules: [MATCH,DIRECT]' > "$cfg/config.yaml"
+            'proxies: []' 'rules: ["MATCH,DIRECT"]' > "$cfg/config.yaml"
           "$bin" -t -d "$cfg" -f "$cfg/config.yaml"
           for f in prizrak-core-android-arm64 prizrak-core-android-armv7 prizrak-core-android-x86_64; do
             test -s "dist/$f" || { echo "::error::нет $f"; exit 1; }
