@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases">⬇️ Download</a> &nbsp;·&nbsp; <a href="gitbook/en/README.md">📖 Docs</a> &nbsp;·&nbsp; <a href="https://github.com/3APA3A-3AHO3A/FixError-core">🧩 Core</a> &nbsp;·&nbsp; <a href="README.md">🇷🇺 Русский</a>
+  <a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases">⬇️ Download</a> &nbsp;·&nbsp; <a href="https://fixerror-2.gitbook.io/fixerror-docs/">📖 Docs</a> &nbsp;·&nbsp; <a href="https://github.com/3APA3A-3AHO3A/FixError-core">🧩 Core</a> &nbsp;·&nbsp; <a href="README.md">🇷🇺 Русский</a>
 </p>
 
 This is where builds of the **FixError** VPN client are released, together with its documentation for users, Remnawave providers and developers.
@@ -22,7 +22,7 @@ This is where builds of the **FixError** VPN client are released, together with 
 | | |
 |---|---|
 | ⬇️ **Releases** | Android APKs: `arm64`, `armv7` for older phones, `x86_64` for the emulator |
-| 📖 **Docs** | `gitbook/` folder (RU and EN), published with GitBook: install guide, subscription headers for providers, how the app works |
+| 📖 **Docs** | [fixerror-2.gitbook.io/fixerror-docs](https://fixerror-2.gitbook.io/fixerror-docs/), source in the `gitbook/` folder (RU and EN): install guide, subscription headers for providers, how the app works |
 
 ## Core
 
