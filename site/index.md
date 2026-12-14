@@ -20,22 +20,40 @@ hero:
       link: https://github.com/3APA3A-3AHO3A/FixError-releases/releases
 
 features:
-  - icon: 🔗
+  - icon:
+      src: /icons/link.svg
+      width: 28
+      height: 28
     title: Одна ссылка
     details: Подписка добавляется вставкой или по ссылке fixerror:// с сайта провайдера. Обновляется сама, без разрыва соединения.
-  - icon: 🌍
+  - icon:
+      src: /icons/globe.svg
+      width: 28
+      height: 28
     title: Серверы как у провайдера
-    details: Группы, названия, флаги и значки берутся из шаблона mihomo провайдера. Пинг одной кнопкой.
-  - icon: 🧭
+    details: Группы, названия и флаги — из шаблона mihomo провайдера. Сервер можно выбрать до подключения, пинг перемеряется нажатием.
+  - icon:
+      src: /icons/split.svg
+      width: 28
+      height: 28
     title: Раздельное туннелирование
     details: Банки и госуслуги — напрямую, всё остальное — через VPN. Или наоборот.
-  - icon: 🛡️
+  - icon:
+      src: /icons/shield-check.svg
+      width: 28
+      height: 28
     title: Только ваш провайдер
     details: Приложение не ходит на наши серверы, не собирает статистику и не показывает рекламу.
-  - icon: ⚙️
+  - icon:
+      src: /icons/cpu.svg
+      width: 28
+      height: 28
     title: Prizrak-Core
     details: Ядро на основе mihomo с поддержкой XHTTP, REALITY и постквантового TLS. Работает отдельным процессом.
-  - icon: 📣
+  - icon:
+      src: /icons/megaphone.svg
+      width: 28
+      height: 28
     title: Всё о подписке
-    details: Остаток трафика, срок, объявления и поддержка провайдера — на главном экране.
+    details: Трафик, срок, объявления и кнопка «Продлить» на главной. Уведомления о сроке и рассылки провайдера приходят и при закрытом приложении.
 ---

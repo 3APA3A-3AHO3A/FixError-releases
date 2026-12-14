@@ -14,6 +14,7 @@ FixError is a free client for subscriptions **in mihomo format** (Clash Meta). I
 2. The response carries `subscription-userinfo`, `profile-title`, `support-url`: [headers](/en/providers/headers).
 3. The template has clear group and server names with flags: [mihomo template](/en/providers/template).
 4. Your subscription page has an "Add to FixError" button: [import links](/en/providers/deep-links).
+5. Optional: branding, locks and notifications: [managing settings](/en/providers/control), [announcements and notifications](/en/providers/notifications).
 
 ::: tip Already support Clash Meta, FlClash or Mihomo Party?
 Then FixError most likely works as is: it requests the subscription like any mihomo client.
