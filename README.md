@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases">⬇️ Скачать</a> &nbsp;·&nbsp; <a href="site/">📖 Документация</a> &nbsp;·&nbsp; <a href="https://github.com/3APA3A-3AHO3A/FixError-core">🧩 Ядро</a> &nbsp;·&nbsp; <a href="README.en.md">🇬🇧 English</a>
+  <a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases">⬇️ Скачать</a> &nbsp;·&nbsp; <a href="gitbook/ru/README.md">📖 Документация</a> &nbsp;·&nbsp; <a href="https://github.com/3APA3A-3AHO3A/FixError-core">🧩 Ядро</a> &nbsp;·&nbsp; <a href="README.en.md">🇬🇧 English</a>
 </p>
 
 Здесь выходят сборки VPN-клиента **FixError** и лежит его документация: для пользователей, провайдеров на Remnawave и разработчиков.
@@ -22,7 +22,7 @@
 | | |
 |---|---|
 | ⬇️ **Релизы** | APK для Android: `arm64`, `armv7` для старых телефонов, `x86_64` для эмулятора |
-| 📖 **Документация** | папка `site/`: установка, заголовки подписки для провайдеров, устройство приложения |
+| 📖 **Документация** | папка `gitbook/` (RU и EN), публикуется через GitBook: установка, заголовки подписки для провайдеров, устройство приложения |
 
 ## Ядро
 
