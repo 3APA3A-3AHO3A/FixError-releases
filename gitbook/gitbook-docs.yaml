@@ -2,26 +2,18 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: FixError
   structure:
-    - type: section
-      key: docs
-      title: Документация
-      localizedTitle:
-        en: Documentation
-      path: docs
+    - type: space
+      key: docs-ru
+      title: Русский
+      path: ru
       default: true
-      children:
-        - type: space
-          key: docs-ru
-          title: Русский
-          path: ru
-          default: true
-          content:
-            directory: ./ru
-            language: ru
-        - type: space
-          key: docs-en
-          title: English
-          path: en
-          content:
-            directory: ./en
-            language: en
+      content:
+        directory: ./ru
+        language: ru
+    - type: space
+      key: docs-en
+      title: English
+      path: en
+      content:
+        directory: ./en
+        language: en
