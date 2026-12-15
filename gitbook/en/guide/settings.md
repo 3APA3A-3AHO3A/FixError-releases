@@ -17,7 +17,7 @@ The **Settings** tab is grouped into sections. An item with a lock was pinned by
 | **Mode** | "By rules" works as your provider intended; "All through VPN" sends all traffic through the server; "Direct" keeps VPN on but bypasses the servers. |
 | **DNS** | Which DNS servers to use: the provider's, Cloudflare, Google or Quad9. |
 | **Domain sniffer** | Detects the site from traffic so domain rules match more precisely. |
-| **TUN stack** | gVisor (default), System or Mixed. Change it only if something doesn't work. |
+| **TUN stack** | Desktop only: gVisor (default), System or Mixed. Change it only if something doesn't work. Android always uses gVisor. |
 | **IPv6** | Route IPv6 traffic through VPN. |
 | **LAN access** | Other devices on your network can use the phone as a proxy (port 7890). |
 | **Test URL and timeout** | What and how long to measure server latency with. |
