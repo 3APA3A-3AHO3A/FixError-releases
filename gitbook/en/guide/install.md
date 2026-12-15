@@ -4,10 +4,11 @@ FixError is currently available for **Android 7.0 and newer**. Windows, macOS an
 
 ## Which file to download
 
-Open the [releases page](https://github.com/3APA3A-3AHO3A/FixError-releases/releases) and pick the APK for your phone:
+Open the [releases page](https://github.com/3APA3A-3AHO3A/FixError-releases/releases). The easiest choice is the universal APK, which fits any phone. Per-architecture files are about three times smaller:
 
 | File | Devices |
 | --- | --- |
+| `FixError.apk` (`FixError-test.apk` for test builds) | Any phone. If unsure, take this one. |
 | `FixError-…-arm64.apk` | Almost every phone from the last 7–8 years. Start with this one. |
 | `FixError-…-armv7.apk` | Older and budget phones, if arm64 won't install. |
 | `FixError-…-x86_64.apk` | Emulators and rare Intel tablets. |
@@ -27,13 +28,13 @@ Apps like "CPU-Z" or "Device Info" show it as "Instruction set" or "ABI". `arm64
 
 ## Updating
 
-The app checks for a new version on its own: at launch, once a day, and with "About → Check for updates". When there is one, an "Update available" card appears on the home screen.
+The app checks for a new version on its own: at launch, once a day, and with "About → Check for updates". When there is one, an "Update available" card with an "Install" button appears on the home screen.
 
-1. Tap "Update". FixError downloads the APK for your phone and checks its checksum against the release.
-2. The first time, Android asks you to allow installs from FixError. Turn it on and tap "Update" again.
-3. Confirm the install in the Android dialog. Settings and subscriptions are kept.
+1. Tap "Install". FixError downloads the APK for your phone and checks its checksum against the release.
+2. The first time, Android asks you to allow installs from FixError. Turn it on and tap "Install" again.
+3. Confirm the install in the Android dialog. Settings and subscriptions are kept, and a "FixError updated" notification opens the app.
 
-"Later" hides the card until the next version. Regular builds get only stable releases, test builds get test releases. The app learns about versions from the GitHub releases page: it only requests the `update.json` file, with no subscription data.
+Regular builds get only stable releases, test builds get test releases. The app learns about versions from the GitHub releases page: it only requests the `update.json` file, with no subscription data.
 
 ## If it won't install
 
