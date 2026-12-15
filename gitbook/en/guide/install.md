@@ -36,6 +36,12 @@ The app checks for a new version on its own: at launch, once a day, and with "Ab
 
 Regular builds get only stable releases, test builds get test releases. The app learns about versions from the GitHub releases page: it only requests the `update.json` file, with no subscription data.
 
+{% hint style="info" %}
+**Google Play Protect dialog**
+
+On phones with Google Play, installing or updating may show "App scan recommended — Play Protect hasn't seen this app before". Tap "Scan app": Google checks the APK in a few seconds and the install continues. FixError is not from Google Play, so this dialog is normal for the first installs of a new version.
+{% endhint %}
+
 ## If it won't install
 
 - **"App not installed"** usually means FixError is already installed with a different signing key (for example, a test build). Uninstall the old version and install again.
