@@ -15,7 +15,7 @@ On the first connection Android shows the system "Connection request". Every VPN
 
 The bottom button turns into "Disconnect", and "Connected" with the session time appears at the top. The home screen shows:
 
-* **Provider panel**: logo, name, plan, days and traffic left, the announcement and provider buttons such as "Account", "Support" and "Renew".
+* **Provider panel**: logo, name, plan, days and traffic left, the announcement and provider buttons such as "Account" and "Support". When the subscription or traffic is running out, a window with a payment button appears below.
 * **Location**: the country and city you exit from, your external IP and latency. Tap to pick another server. Below it, download and upload speed with a chart.
 * **News**: the provider's feed. The bell at the top shows unread entries.
 

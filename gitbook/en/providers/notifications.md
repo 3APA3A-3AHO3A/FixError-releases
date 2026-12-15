@@ -7,8 +7,9 @@ FixError uses no push services and none of our servers. Everything the user sees
 The top of the home screen is the provider panel: logo ([`fixerror-brand-logo`](headers.md)), name, plan, traffic and expiry. Below them are the announcement and buttons.
 
 * **Announcement.** The [`announce`](headers.md) header, or the permanent [`fixerror-description`](headers.md) text when there is none.
-* **Buttons.** "Account" (`profile-web-page-url`), "Support" (`support-url`), "Renew" (`fixerror-renew-url`, 7 days before expiry) and up to 4 custom buttons from [`fixerror-buttons`](headers.md).
-* **Top up.** With [`fixerror-topup-days`](headers.md) set, a prominent top-up button comes first that many days before expiry. Label and address: [`fixerror-topup-text`](headers.md) and [`fixerror-topup-url`](headers.md).
+* **Buttons.** "Account" (`profile-web-page-url`), "Support" (`support-url`) and up to 4 custom buttons from [`fixerror-buttons`](headers.md).
+* **"Subscription ends soon" window.** On the home screen `fixerror-topup-days` days (default 3) before expiry, with a payment button.
+* **"Traffic running out" window.** When remaining traffic drops below `fixerror-traffic-left` (default 10%), with a "Buy traffic" button.
 
 ## News feed
 
@@ -39,7 +40,7 @@ From [`subscription-userinfo`](headers.md) the app reminds the user:
 - 3 days before expiry, 1 day before, and on the day it ends;
 - at 90% traffic used and when traffic runs out.
 
-Each reminder arrives once. Tapping it opens [`fixerror-renew-url`](headers.md) if set. The provider panel also shows a "Renew" button.
+Each reminder arrives once. Tapping it opens [`fixerror-renew-url`](headers.md) if set.
 
 ## What to enable
 
