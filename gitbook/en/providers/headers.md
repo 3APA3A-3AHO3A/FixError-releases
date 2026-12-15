@@ -26,7 +26,7 @@ Everything FixError shows and how it behaves is set by the provider through HTTP
 
 | Header | Purpose | Notes | Compatible header |
 | --- | --- | --- | --- |
-| `fixerror-brand-name` | Provider name in notification titles, and on the home screen panel when the subscription sends no `profile-title` (the panel title is `profile-title`, as in other clients). | Plain text, or `base64:` + UTF-8 in Base64 (for non-ASCII text). Default: `FixError`. | `flclashx-servicename` |
+| `fixerror-brand-name` | Fallback service name, used only when the subscription sends no `profile-title`. The panel, subscription list and notification titles use `profile-title`, as in other clients. | Plain text, or `base64:` + UTF-8 in Base64 (for non-ASCII text). Default: `FixError`. | `flclashx-servicename` |
 | `fixerror-brand-logo` | Logo on the provider panel on the home screen. | `https://` only. SVG or PNG/WebP, square, at least 128×128. Loaded from your address. Default: first letter of the name. | `flclashx-servicelogo` |
 | `fixerror-brand-color` | App accent colour. The user may pick their own in Settings → Theme. | `#RRGGBB`. Default: FixError colour. | `flclashx-hex` |
 
