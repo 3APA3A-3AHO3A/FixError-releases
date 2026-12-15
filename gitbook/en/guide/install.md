@@ -25,6 +25,16 @@ Apps like "CPU-Z" or "Device Info" show it as "Instruction set" or "ABI". `arm64
 3. If Android asks, allow installs from this source (the browser or file manager).
 4. Tap "Install".
 
+## Updating
+
+The app checks for a new version on its own: at launch, once a day, and with "About → Check for updates". When there is one, an "Update available" card appears on the home screen.
+
+1. Tap "Update". FixError downloads the APK for your phone and checks its checksum against the release.
+2. The first time, Android asks you to allow installs from FixError. Turn it on and tap "Update" again.
+3. Confirm the install in the Android dialog. Settings and subscriptions are kept.
+
+"Later" hides the card until the next version. Regular builds get only stable releases, test builds get test releases. The app learns about versions from the GitHub releases page: it only requests the `update.json` file, with no subscription data.
+
 ## If it won't install
 
 - **"App not installed"** usually means FixError is already installed with a different signing key (for example, a test build). Uninstall the old version and install again.
