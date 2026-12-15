@@ -9,7 +9,7 @@ Open the [releases page](https://github.com/3APA3A-3AHO3A/FixError-releases/rele
 | File | Devices |
 | --- | --- |
 | `FixError.apk` (`FixError-test.apk` for test builds) | Any phone. If unsure, take this one. |
-| `FixError-…-arm64.apk` | Almost every phone from the last 7–8 years. Start with this one. |
+| `FixError-…-arm64.apk` | Almost every phone from the last 7–8 years. |
 | `FixError-…-armv7.apk` | Older and budget phones, if arm64 won't install. |
 | `FixError-…-x86_64.apk` | Emulators and rare Intel tablets. |
 
