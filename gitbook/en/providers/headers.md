@@ -42,10 +42,13 @@ Everything FixError shows and how it behaves is set by the provider through HTTP
 | `fixerror-buttons` | Up to 4 custom buttons on the provider panel: channel, chat, site, promo. | A JSON array, or `base64:` of it. Fields: `text` (up to 24 chars), `url` (`https://` or `tg://`), optional `icon`: `chat`, `telegram`, `site`, `gift`, `star`, `help`, `account`, `pay`, `card`, `news`, `radio`, `mail`, `sale`, `heart`. Default: no buttons. | — |
 | `fixerror-news` | "News" feed on the home screen: several entries with date, colour and button. The user marks them read and hides them. | JSON array (or `base64:`), up to 20 entries. Fields: `title`, `text`, `date` (ISO 8601 or Unix time), `level` (`info`, `success`, `warning`, `danger`), `url` and `button` for a button, `id` so an edited entry is not treated as new. Default: no feed. | — |
 | `fixerror-news-url` | Feed URL when there are too many entries for a header. The app downloads it on each subscription refresh. | `https://` only. Response: a JSON array as in `fixerror-news`, or `{"items": [...]}`, up to 64 KB. Default: no feed. | — |
-| `fixerror-renew-url` | "Renew" button on the provider panel 7 days before expiry. Expiry and traffic notifications lead here too. | `https://` only. Other schemes are ignored. Default: no button. | `sub-expire-button-link`, `flclashx-buyplan` |
-| `fixerror-topup-days` | How many days before expiry to show the main "Top up" button. | Integer, 0 to 365. Default: no button. | — |
-| `fixerror-topup-text` | Top-up button label. | Plain text, or `base64:` + UTF-8 in Base64 (for non-ASCII text). Default: `Top up`. | — |
-| `fixerror-topup-url` | Where the top-up button leads. | `https://` only. Other schemes are ignored. Default: the `fixerror-renew-url` address. | — |
+| `fixerror-renew-url` | Default payment address: for the "Subscription ends soon" window and expiry and traffic notifications. | `https://` only. Other schemes are ignored. Default: none. | `sub-expire-button-link`, `flclashx-buyplan` |
+| `fixerror-topup-days` | How many days before expiry to show the "Subscription ends soon" window with a payment button on the home screen. | Integer, 0 to 365; `0` turns the window off. Default: `3`. No window when neither `fixerror-topup-url` nor `fixerror-renew-url` is set. | — |
+| `fixerror-topup-text` | Button label in the expiry window. | Plain text, or `base64:` + UTF-8 in Base64 (for non-ASCII text). Default: `Top up`. | — |
+| `fixerror-topup-url` | Where the button in the expiry window leads. | `https://` only. Other schemes are ignored. Default: the `fixerror-renew-url` address. | — |
+| `fixerror-traffic-left` | At what remaining traffic to show the "Traffic running out" window with a buy button. | Percent of the limit (`10%`; a bare `10` is also percent) or an amount (`5GB`, `500MB`). `0` turns the window off. Default: `10%`. Works only with a traffic limit in `subscription-userinfo`. | — |
+| `fixerror-traffic-text` | Button label in the traffic window. | Plain text, or `base64:` + UTF-8 in Base64. Default: `Buy traffic`. | — |
+| `fixerror-traffic-url` | Where the button in the traffic window leads. | `https://` only. Default: `fixerror-topup-url`, then `fixerror-renew-url`. | — |
 | `fixerror-notify` | Which background notifications to show. The app checks the subscription every 6 hours and only contacts your server. | Comma-separated: `announce`, `expiry` (3 days, 1 day, on expiry), `traffic` (90% and 100%). `off` disables all. Default: all three. The user may change it. | — |
 
 ## Behaviour
@@ -77,6 +80,7 @@ fixerror-brand-logo: https://example.org/logo.svg
 fixerror-brand-color: #4F46E5
 fixerror-renew-url: https://t.me/example_bot?start=renew
 fixerror-topup-days: 3
+fixerror-traffic-left: 10%
 fixerror-buttons: [{"text":"Channel","url":"https://t.me/example_news","icon":"telegram"}]
 fixerror-split-mode: exclude
 fixerror-split-apps: ru.sberbankmobile, ru.gosuslugi.pos
