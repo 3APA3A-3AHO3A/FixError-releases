@@ -4,7 +4,7 @@ FixError is currently available for **Android 7.0 and newer**. Windows, macOS an
 
 ## Which file to download
 
-Open the [releases page](https://github.com/3APA3A-3AHO3A/FixError-releases/releases). The easiest choice is the universal APK, which fits any phone. Per-architecture files are about three times smaller:
+Open the [latest release](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/latest) (test build: [android-test](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/android-test)). The easiest choice is the universal APK, which fits any phone. Per-architecture files are about three times smaller:
 
 | File | Devices |
 | --- | --- |
@@ -44,7 +44,7 @@ On phones with Google Play, installing or updating may show "App scan recommende
 
 ## If it won't install
 
-- **"App not installed"** usually means FixError is already installed with a different signing key (for example, a test build). Uninstall the old version and install again.
+- **"App not installed"** usually means FixError is already installed with a different signing key (for example, one installed from another source). Uninstall the old version and install again.
 - **Incomplete download** — the file is noticeably smaller than on the release page. Download it again.
 - **Low storage** — installing needs about twice the APK size.
 - **Wrong architecture** — try `armv7`.
