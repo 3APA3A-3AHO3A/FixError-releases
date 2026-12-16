@@ -12,7 +12,7 @@ A VPN client for Remnawave subscriptions. Paste the link, tap Connect.
 
 <a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/android-test"><img alt="Download for Android" src="https://img.shields.io/badge/Android-download%20APK-0FB37A?style=for-the-badge&logo=android&logoColor=white"></a>
 &nbsp;
-<img alt="Windows coming soon" src="https://img.shields.io/badge/Windows-coming%20soon-3d4450?style=for-the-badge">
+<a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/windows-test"><img alt="Windows: test build" src="https://img.shields.io/badge/Windows-test%20build-0FB37A?style=for-the-badge"></a>
 
 <br><br>
 
@@ -30,6 +30,8 @@ A VPN client for Remnawave subscriptions. Paste the link, tap Connect.
 2. Install it, paste the subscription link from your provider and tap Connect.
 
 Requires Android 7 or newer. This is a test build that updates with every change.
+
+**Windows 10/11 (x64):** only a [test build](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/windows-test) for now. `FixError-test-Setup.exe` is the installer, `portable.zip` runs without installing. The file is not signed: in the SmartScreen window click "More info" → "Run anyway".
 
 ## Features
 
