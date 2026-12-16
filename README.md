@@ -12,7 +12,7 @@ VPN-клиент для подписок Remnawave. Вставили ссылк�
 
 <a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases/latest"><img alt="Скачать для Android" src="https://img.shields.io/badge/Android-скачать%20APK-0FB37A?style=for-the-badge&logo=android&logoColor=white"></a>
 &nbsp;
-<img alt="Windows скоро" src="https://img.shields.io/badge/Windows-скоро-3d4450?style=for-the-badge">
+<a href="https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/windows-test"><img alt="Windows: тестовая сборка" src="https://img.shields.io/badge/Windows-тестовая%20сборка-0FB37A?style=for-the-badge"></a>
 
 <br><br>
 
@@ -30,6 +30,8 @@ VPN-клиент для подписок Remnawave. Вставили ссылк�
 2. Установите, вставьте ссылку на подписку от провайдера и нажмите «Подключить».
 
 Нужен Android 7 или новее. Приложение само предлагает обновиться, когда выходит новая версия. Для проверки свежих изменений есть [тестовая сборка](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/android-test).
+
+**Windows 10/11 (x64):** пока только [тестовая сборка](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/windows-test). `FixError-test-Setup.exe` — установщик, `portable.zip` — без установки. Файл не подписан: в окне SmartScreen нажмите «Подробнее» → «Выполнить в любом случае». Подробнее в [документации](https://fixerror-app.gitbook.io/docs).
 
 ## Возможности
 
