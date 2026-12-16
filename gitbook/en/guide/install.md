@@ -28,7 +28,7 @@ Apps like "CPU-Z" or "Device Info" show it as "Instruction set" or "ABI". `arm64
 
 ## Updating
 
-The app checks for a new version on its own: at launch, once a day, and with "About → Check for updates". When there is one, an "Update available" card with an "Install" button appears on the home screen.
+The app checks for a new version on its own: at launch, once a day, and with "About → Check for updates". When there is one, an "Update available" card with an "Install" button appears on the home screen, and in "About" the check button turns into "Install update". The downloaded file is deleted right after the install or if you cancel it.
 
 1. Tap "Install". FixError downloads the APK for your phone and checks its checksum against the release.
 2. The first time, Android asks you to allow installs from FixError. Turn it on and tap "Install" again.
