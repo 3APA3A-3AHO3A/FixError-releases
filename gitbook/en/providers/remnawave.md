@@ -1,20 +1,20 @@
 # Remnawave setup
 
-FixError requests the subscription with a User-Agent starting with `mihomo`. Most panels already have a response rule for mihomo clients, so there is nothing to set up.
+FixError requests the subscription with a User-Agent like `FixError/0.1.0 (Android; build 130) mihomo/1.19.35`: the app name first, the core last. If the panel still answers with something other than mihomo YAML (for example base64), the app retries at `…/mihomo`, which every Remnawave panel serves. So usually there is nothing to set up, but a rule of your own is more reliable and saves a request.
 
 ## Check that it works
 
 1. Open **Subscriptions → Response Rules**.
-2. Make sure there is a rule matching `User-Agent` "starts with `mihomo`" (or the regex `^mihomo`) with response type **MIHOMO**.
+2. Make sure there is a rule matching `User-Agent` "contains `FixError/`" or "contains `mihomo`" with response type **MIHOMO**. A "starts with `mihomo`" rule (`^mihomo`) does not match FixError; the `…/mihomo` fallback is used then.
 3. Test the rule with the built-in tester and this User-Agent:
 
 ```
-mihomo/v1.19.34 FixError/0.1.0 (Android)
+FixError/0.1.0 (Android; build 130) mihomo/1.19.35
 ```
 
 ## A dedicated rule for FixError
 
-To serve FixError its own template (for example, with phone-friendly groups), add a rule **above** the general mihomo rule:
+To serve FixError its own template (for example, with phone-friendly groups), add a rule **above** the general rules (including other apps' rules that look for `mihomo`):
 
 - Condition: `User-Agent` **contains** `FixError/`.
 - Response: **MIHOMO**, the template you want.

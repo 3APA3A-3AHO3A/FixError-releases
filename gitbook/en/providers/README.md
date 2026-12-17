@@ -10,7 +10,7 @@ FixError is a free client for subscriptions **in mihomo format** (Clash Meta). I
 
 ## Checklist
 
-1. The panel serves mihomo to User-Agents starting with `mihomo`: [Remnawave setup](remnawave.md).
+1. The panel serves mihomo to User-Agents containing `FixError/` or `mihomo` (otherwise the app uses `…/mihomo` itself): [Remnawave setup](remnawave.md).
 2. The response carries `subscription-userinfo`, `profile-title`, `support-url`: [headers](headers.md).
 3. The template has clear group and server names with flags: [mihomo template](template.md).
 4. Your subscription page has an "Add to FixError" button: [import links](deep-links.md).
