@@ -34,7 +34,7 @@ Everything FixError shows and how it behaves is set by the provider through HTTP
 
 | Header | Purpose | Notes | Compatible header |
 | --- | --- | --- | --- |
-| `announce` | Announcement on the provider panel. A new text also arrives as a notification when the app is closed: this is how you send broadcasts. | Plain text, or `base64:` + UTF-8 in Base64 (for non-ASCII text). Default: no announcement. | shared by clients |
+| `announce` | Announcement on the provider panel. A long one can be folded to one line by a tap; a new text shows unfolded. A new text also arrives as a notification when the app is closed: this is how you send broadcasts. | Plain text, or `base64:` + UTF-8 in Base64 (for non-ASCII text). Default: no announcement. | shared by clients |
 | `fixerror-description` | Permanent text on the provider panel when there is no `announce`: plan, perks, contacts. | Plain text, or `base64:` + UTF-8 in Base64 (for non-ASCII text). Default: no text. | — |
 | `fixerror-announce-color` | Announcement card colour. | `info`, `success`, `warning`, `danger`. Default: `info`. | — |
 | `fixerror-announce-button-text` | Button label in the announcement. Shown only together with the URL. | Plain text, or `base64:` + UTF-8 in Base64 (for non-ASCII text). Default: `More`. | — |
@@ -42,13 +42,13 @@ Everything FixError shows and how it behaves is set by the provider through HTTP
 | `fixerror-buttons` | Up to 4 custom buttons on the provider panel: channel, chat, site, promo. | A JSON array, or `base64:` of it. Fields: `text` (up to 24 chars), `url` (`https://` or `tg://`), optional `icon`: `chat`, `telegram`, `site`, `gift`, `star`, `help`, `account`, `pay`, `card`, `news`, `radio`, `mail`, `sale`, `heart`. Default: no buttons. | — |
 | `fixerror-news` | "News" feed on the home screen: several entries with date, colour and button. The user marks them read and hides them. | JSON array (or `base64:`), up to 20 entries. Fields: `title`, `text`, `date` (ISO 8601 or Unix time), `level` (`info`, `success`, `warning`, `danger`), `url` and `button` for a button, `id` so an edited entry is not treated as new. Default: no feed. | — |
 | `fixerror-news-url` | Feed URL when there are too many entries for a header. The app downloads it on each subscription refresh. | `https://` only. Response: a JSON array as in `fixerror-news`, or `{"items": [...]}`, up to 64 KB. Default: no feed. | — |
-| `fixerror-renew-url` | Default payment address: for the "Subscription ends soon" window and expiry and traffic notifications. | `https://` only. Other schemes are ignored. Default: none. | `sub-expire-button-link`, `flclashx-buyplan` |
-| `fixerror-topup-days` | How many days before expiry to show the "Subscription ends soon" window with a payment button on the home screen. | Integer, 0 to 365; `0` turns the window off. Default: `3`. No window when neither `fixerror-topup-url` nor `fixerror-renew-url` is set. | — |
-| `fixerror-topup-text` | Button label in the expiry window. | Plain text, or `base64:` + UTF-8 in Base64 (for non-ASCII text). Default: `Top up`. | — |
-| `fixerror-topup-url` | Where the button in the expiry window leads. | `https://` only. Other schemes are ignored. Default: the `fixerror-renew-url` address. | — |
-| `fixerror-traffic-left` | At what remaining traffic to show the "Traffic running out" window with a buy button. | Percent of the limit (`10%`; a bare `10` is also percent) or an amount (`5GB`, `500MB`). `0` turns the window off. Default: `10%`. Works only with a traffic limit in `subscription-userinfo`. | — |
-| `fixerror-traffic-text` | Button label in the traffic window. | Plain text, or `base64:` + UTF-8 in Base64. Default: `Buy traffic`. | — |
-| `fixerror-traffic-url` | Where the button in the traffic window leads. | `https://` only. Default: `fixerror-topup-url`, then `fixerror-renew-url`. | — |
+| `fixerror-renew-url` | Default payment address: for the "days left" strip and expiry and traffic notifications. | `https://` only. Other schemes are ignored. Default: none. | `sub-expire-button-link`, `flclashx-buyplan` |
+| `fixerror-topup-days` | How many days before expiry to show the "N days left" strip with a payment button on the home screen (in the provider card, under the name). | Integer, 0 to 365; `0` turns the strip off. Default: `3`. No strip when neither `fixerror-topup-url` nor `fixerror-renew-url` is set. | — |
+| `fixerror-topup-text` | Button label in the expiry strip. | Plain text, or `base64:` + UTF-8 in Base64 (for non-ASCII text). Default: `Top up`. | — |
+| `fixerror-topup-url` | Where the button in the expiry strip leads. | `https://` only. Other schemes are ignored. Default: the `fixerror-renew-url` address. | — |
+| `fixerror-traffic-left` | At what remaining traffic to show the "N GB left" strip with a buy button on the home screen. | Percent of the limit (`10%`; a bare `10` is also percent) or an amount (`5GB`, `500MB`). `0` turns the strip off. Default: `10%`. Works only with a traffic limit in `subscription-userinfo`. | — |
+| `fixerror-traffic-text` | Button label in the traffic strip. | Plain text, or `base64:` + UTF-8 in Base64. Default: `Buy traffic`. | — |
+| `fixerror-traffic-url` | Where the button in the traffic strip leads. | `https://` only. Default: `fixerror-topup-url`, then `fixerror-renew-url`. | — |
 | `fixerror-notify` | Which background notifications to show. The app checks the subscription every 6 hours and only contacts your server. | Comma-separated: `announce`, `expiry` (3 days, 1 day, on expiry), `traffic` (90% and 100%). `off` disables all. Default: all three. The user may change it. | — |
 
 ## Behaviour
