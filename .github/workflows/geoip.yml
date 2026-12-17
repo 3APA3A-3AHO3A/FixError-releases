@@ -1,0 +1,53 @@
+# База стран для карты в приложении FixError: DB-IP Lite Country (IPv4, MMDB),
+# лицензия CC BY 4.0, «IP Geolocation by DB-IP» (https://db-ip.com).
+# Раз в месяц берём свежую сборку из пакета npm @ip-location-db/dbip-country-mmdb
+# и кладём в отдельную ветку geoip (одна запись, без истории). Приложение
+# скачивает файл с raw.githubusercontent.com и сверяет SHA-256.
+name: geoip
+
+on:
+  schedule:
+    - cron: '17 4 3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: geoip
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Скачать и проверить базу
+        run: |
+          set -euo pipefail
+          mkdir out pkg
+          url=$(curl -fsSL https://registry.npmjs.org/@ip-location-db/dbip-country-mmdb/latest | jq -r .dist.tarball)
+          version=$(curl -fsSL https://registry.npmjs.org/@ip-location-db/dbip-country-mmdb/latest | jq -r .version)
+          curl -fsSL "$url" | tar -xz -C pkg
+          f=pkg/package/dbip-country-ipv4.mmdb
+          size=$(stat -c %s "$f")
+          [ "$size" -gt 1000000 ] || { echo "база подозрительно мала: $size"; exit 1; }
+          grep -aq 'MaxMind.com' "$f" || { echo "это не MMDB"; exit 1; }
+          cp "$f" out/dbip-country-ipv4.mmdb
+          cp pkg/package/DBIP-LICENSE out/LICENSE-DBIP.txt
+          (cd out && sha256sum dbip-country-ipv4.mmdb | cut -d' ' -f1 > dbip-country-ipv4.mmdb.sha256)
+          printf 'DB-IP Lite Country IPv4 (CC BY 4.0, IP Geolocation by DB-IP)\nnpm @ip-location-db/dbip-country-mmdb %s\n' "$version" > out/README.txt
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+      - name: Опубликовать в ветку geoip
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          old=$(curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/geoip/dbip-country-ipv4.mmdb.sha256" || true)
+          if [ "$old" = "$(cat out/dbip-country-ipv4.mmdb.sha256)" ]; then echo "база не изменилась"; exit 0; fi
+          cd out
+          git init -q -b geoip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "База стран DB-IP Lite ${VERSION}"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" geoip
