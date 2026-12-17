@@ -19,9 +19,10 @@ Your provider doesn't serve the subscription in mihomo format. Let them know; th
 The link is outdated or the subscription is disabled. Get a new link from your provider.
 
 ### The connection drops right away
-Open **Settings → Log**, tap the copy button and send the log to your provider's support. The log contains no passwords or keys.
+Open **Settings → Advanced → Core log**, tap the copy button and send the log to your provider's support. The log contains no passwords or keys.
 
 ## Log and connections
 
 - **Log**: recent core messages: connection errors, rule downloads.
-- **Connections**: what is open right now, by which rule and through which server. Handy to see whether a site goes through the VPN or direct.
+- **Connections**: what is open right now, by which rule and through which server.
+- **Check a site** in **Settings → Network**: whether a site goes through the VPN or direct, and why.
