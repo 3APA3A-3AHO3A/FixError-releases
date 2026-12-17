@@ -15,7 +15,7 @@
 ## Principles
 
 - **The core is a separate process.** The app doesn't link the core: it starts the built binary and talks to it over a REST API on `127.0.0.1` with a random key. The core can be updated or rolled back on its own.
-- **Connections go only to the provider.** The app contacts nothing but the subscription address and what the provider's config says.
+- **Connections go only to the provider.** The app contacts nothing but the subscription address and what the provider's config says. The exceptions are on GitHub: app updates, geo databases and the DB-IP country database for the map (branch `geoip` of this repository, refreshed monthly).
 - **The provider's template rules.** The app changes only what the platform needs.
 
 ## Android
@@ -33,7 +33,10 @@
 | `PUT /proxies/{group}` | Select a server. |
 | `GET /group/{group}/delay` | Group latency test. |
 | `GET /traffic` | Speed (a JSON stream, once a second). |
-| `GET /connections`, `DELETE /connections/{id}` | List and close connections. |
+| `GET /connections`, `DELETE /connections/{id}` | List and close connections; also feeds the Network summary. |
+| `GET /rules/match?host=` | Check a site: rule, chain and exit (FixError-core patch 0002). |
+| `GET /rules`, `GET /providers/rules`, `PUT /providers/rules/{name}` | Rules and rule sets, rule set update. |
+| `GET /dns/query?name=` | A site's address for the map when the connection has none. |
 | `PUT /configs?force=true` | Reload the config after a subscription refresh without dropping the VPN. |
 
 ## Builds

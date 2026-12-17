@@ -19,7 +19,8 @@ The provider decides what the user may change in the app. There are three levels
 | DNS | mihomo template (`dns`) | `dns` | — |
 | LAN access | off | `lan` | — |
 | News feed | `fixerror-news`, `fixerror-news-url` | — | `news` |
-| Connections, log | — | — | `connections`, `log` |
+| Network (summary, map, site check) | — | — | `network` |
+| Advanced: connections, rules, DNS; log | — | — | `connections`, `log` |
 
 {% hint style="success" %}
 **The user can always return to your settings**

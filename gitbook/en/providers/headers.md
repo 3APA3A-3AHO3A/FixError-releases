@@ -66,7 +66,7 @@ Everything FixError shows and how it behaves is set by the provider through HTTP
 | Header | Purpose | Notes | Compatible header |
 | --- | --- | --- | --- |
 | `fixerror-lock` | What the user may not change. Your value applies; the control shows a lock. | `subscription` (URL); `profiles` (add and switch subscriptions); `servers` (server choice); `split`; `auto-connect`; `update` (refresh interval); `mode` (routing mode); `dns`; `lan` (LAN access); `ping-url` (latency test URL). Default: everything editable. | — |
-| `fixerror-hide` | Which parts of the UI to hide. | `servers`, `profiles`, `split`, `connections`, `log`, `subscription`, `update`, `news`. Default: everything visible. | — |
+| `fixerror-hide` | Which parts of the UI to hide. | `servers`, `profiles`, `split`, `network`, `connections`, `log`, `subscription`, `update`, `news`. Default: everything visible. | — |
 
 ## Example set
 
