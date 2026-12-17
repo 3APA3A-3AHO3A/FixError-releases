@@ -3,7 +3,7 @@
 ```
 ┌──────────────────────────── Android ────────────────────────────┐
 │  UI (Flutter)                                                    │
-│    │  subscription: GET with mihomo User-Agent, provider headers │
+│    │  subscription: GET with FixError User-Agent, provider headers│
 │    │  config.yaml: provider template + TUN + local control       │
 │    ▼                                                             │
 │  VpnService (Kotlin) ── TUN fd ──► Prizrak-Core (separate process)

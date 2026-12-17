@@ -10,7 +10,7 @@ FixError — бесплатный клиент для подписок **в фо
 
 ## Чек-лист подключения
 
-1. Панель отдаёт mihomo по User-Agent, начинающемуся с `mihomo` — [настройка Remnawave](remnawave.md).
+1. Панель отдаёт mihomo по User-Agent с `FixError/` или `mihomo` (иначе приложение само берёт адрес `…/mihomo`) — [настройка Remnawave](remnawave.md).
 2. В ответе есть заголовки `subscription-userinfo`, `profile-title`, `support-url` — [заголовки](headers.md).
 3. В шаблоне понятные названия групп и серверов с флагами — [шаблон mihomo](template.md).
 4. На странице подписки есть кнопка «Добавить в FixError» — [ссылки для импорта](deep-links.md).

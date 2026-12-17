@@ -1,11 +1,11 @@
 # Subscription request
 
-The app fetches the subscription link with a plain `GET` and these headers:
+The app fetches the subscription link with a plain `GET`, over `https://` only (a response over 16 MB is rejected), and these headers:
 
 | Header | Example | Purpose |
 | --- | --- | --- |
-| `User-Agent` | `mihomo/v1.19.34 FixError/0.1.0 (Android)` | Starts with `mihomo`, so standard panel rules match. `FixError/` tells the app apart. |
-| `x-hwid` | `3f9a…` (32 hex characters) | A stable per-install ID for device limits. Random, created on first launch, not tied to the phone number or IMEI. |
+| `User-Agent` | `FixError/0.1.0 (Android; build 130) mihomo/1.19.35` | App name first, so panels and admin tools show it. The core comes last: rules that look for `mihomo` anywhere still match. If the panel returns something other than mihomo YAML, the app requests `…/mihomo`. |
+| `x-hwid` | `3f9a…` (32 hex characters) | A stable device ID for device limits: a salted SHA-256 hash of ANDROID_ID, so it survives reinstalls. ANDROID_ID itself, the phone number and IMEI are never sent. |
 | `x-device-os` | `Android` | Platform. |
 | `x-app-version` | `0.1.0` | App version. |
 
