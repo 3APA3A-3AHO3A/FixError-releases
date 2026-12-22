@@ -6,7 +6,7 @@ FixError доступен для **Android 7.0 и новее** и **Windows 10/1
 
 ### Какой файл скачать
 
-Откройте [последний выпуск](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/latest) (тестовая сборка — [android-test](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/android-test)). Проще всего скачать универсальный APK — он подходит любому телефону. Файлы под архитектуру меньше примерно втрое:
+Откройте [последний выпуск](https://github.com/3APA3A-3AHO3A/remnawave-client-releases/releases/latest) (тестовая сборка — [android-test](https://github.com/3APA3A-3AHO3A/remnawave-client-releases/releases/tag/android-test)). Проще всего скачать универсальный APK — он подходит любому телефону. Файлы под архитектуру меньше примерно втрое:
 
 | Файл | Для каких устройств |
 | --- | --- |
@@ -53,7 +53,7 @@ FixError доступен для **Android 7.0 и новее** и **Windows 10/1
 
 ## Windows
 
-Тестовая сборка лежит в выпуске [windows-test](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/windows-test):
+Тестовая сборка лежит в выпуске [windows-test](https://github.com/3APA3A-3AHO3A/remnawave-client-releases/releases/tag/windows-test):
 
 | Файл | Что это |
 | --- | --- |

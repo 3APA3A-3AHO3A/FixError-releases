@@ -6,7 +6,7 @@ FixError is available for **Android 7.0 and newer** and **Windows 10/11 (x64)**,
 
 ### Which file to download
 
-Open the [latest release](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/latest) (test build: [android-test](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/android-test)). The easiest choice is the universal APK, which fits any phone. Per-architecture files are about three times smaller:
+Open the [latest release](https://github.com/3APA3A-3AHO3A/remnawave-client-releases/releases/latest) (test build: [android-test](https://github.com/3APA3A-3AHO3A/remnawave-client-releases/releases/tag/android-test)). The easiest choice is the universal APK, which fits any phone. Per-architecture files are about three times smaller:
 
 | File | Devices |
 | --- | --- |
@@ -53,7 +53,7 @@ On phones with Google Play, installing or updating may show "App scan recommende
 
 ## Windows
 
-The test build is in the [windows-test](https://github.com/3APA3A-3AHO3A/FixError-releases/releases/tag/windows-test) release:
+The test build is in the [windows-test](https://github.com/3APA3A-3AHO3A/remnawave-client-releases/releases/tag/windows-test) release:
 
 | File | What it is |
 | --- | --- |

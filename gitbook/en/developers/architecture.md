@@ -34,7 +34,7 @@
 | `GET /group/{group}/delay` | Group latency test. |
 | `GET /traffic` | Speed (a JSON stream, once a second). |
 | `GET /connections`, `DELETE /connections/{id}` | List and close connections; also feeds the Network summary. |
-| `GET /rules/match?host=` | Check a site: rule, chain and exit (FixError-core patch 0002). |
+| `GET /rules/match?host=` | Check a site: rule, chain and exit (remnawave-client-core patch 0002). |
 | `GET /rules`, `GET /providers/rules`, `PUT /providers/rules/{name}` | Rules and rule sets, rule set update. |
 | `GET /dns/query?name=` | A site's address for the map when the connection has none. |
 | `PUT /configs?force=true` | Reload the config after a subscription refresh without dropping the VPN. |

@@ -7,7 +7,7 @@ description: A VPN client for any Remnawave provider.
 FixError is a VPN client for subscriptions from any provider on the Remnawave panel. Paste your subscription link and the app does the rest.
 
 {% hint style="success" %}
-**Download.** The latest Android build is in [releases](https://github.com/3APA3A-3AHO3A/FixError-releases/releases). See [Install](guide/install.md) to pick the right file.
+**Download.** The latest Android build is in [releases](https://github.com/3APA3A-3AHO3A/remnawave-client-releases/releases). See [Install](guide/install.md) to pick the right file.
 {% endhint %}
 
 ## What it does

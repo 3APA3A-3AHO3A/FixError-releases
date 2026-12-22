@@ -1,8 +1,8 @@
 # Ядро и правки
 
-FixError использует **[Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core)** — ядро на основе mihomo с поддержкой XHTTP, постквантового обмена ключами в uTLS и REALITY. Лицензия ядра — GPL-3.0, поэтому его исходники и наши правки открыты в отдельном репозитории [FixError-core](https://github.com/3APA3A-3AHO3A/FixError-core). Там же выходят его сборки.
+FixError использует **[Prizrak-Core](https://github.com/legiz-ru/Prizrak-Core)** — ядро на основе mihomo с поддержкой XHTTP, постквантового обмена ключами в uTLS и REALITY. Лицензия ядра — GPL-3.0, поэтому его исходники и наши правки открыты в отдельном репозитории [remnawave-client-core](https://github.com/3APA3A-3AHO3A/remnawave-client-core). Там же выходят его сборки.
 
-## Что лежит в FixError-core
+## Что лежит в remnawave-client-core
 
 | Путь | Что это |
 | --- | --- |
@@ -24,8 +24,8 @@ FixError использует **[Prizrak-Core](https://github.com/legiz-ru/Prizr
 ## Собрать самому
 
 ```bash
-git clone https://github.com/3APA3A-3AHO3A/FixError-core
-cd FixError-core
+git clone https://github.com/3APA3A-3AHO3A/remnawave-client-core
+cd remnawave-client-core
 ./scripts/build-core.sh out   # бинарники появятся в папке out
 ```
 

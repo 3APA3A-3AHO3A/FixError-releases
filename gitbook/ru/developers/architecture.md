@@ -34,7 +34,7 @@
 | `GET /group/{группа}/delay` | Пинг группы. |
 | `GET /traffic` | Скорость (поток JSON раз в секунду). |
 | `GET /connections`, `DELETE /connections/{id}` | Список и закрытие соединений; из них же сводка «Сеть». |
-| `GET /rules/match?host=` | «Проверить сайт»: правило, цепочка и выход (патч FixError-core 0002). |
+| `GET /rules/match?host=` | «Проверить сайт»: правило, цепочка и выход (патч remnawave-client-core 0002). |
 | `GET /rules`, `GET /providers/rules`, `PUT /providers/rules/{имя}` | Правила и наборы правил, обновление набора. |
 | `GET /dns/query?name=` | Адрес сайта для карты, если в соединении его нет. |
 | `PUT /configs?force=true` | Перечитать конфиг после обновления подписки без разрыва VPN. |

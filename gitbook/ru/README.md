@@ -7,7 +7,7 @@ description: VPN-клиент для любого провайдера на Remn
 FixError — VPN-клиент для подписок любого провайдера на панели Remnawave. Вставьте ссылку на подписку, остальное приложение сделает само.
 
 {% hint style="success" %}
-**Скачать.** Свежая сборка для Android лежит в [релизах](https://github.com/3APA3A-3AHO3A/FixError-releases/releases). Как выбрать файл — в разделе [Установка](guide/install.md).
+**Скачать.** Свежая сборка для Android лежит в [релизах](https://github.com/3APA3A-3AHO3A/remnawave-client-releases/releases). Как выбрать файл — в разделе [Установка](guide/install.md).
 {% endhint %}
 
 ## Что умеет
