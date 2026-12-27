@@ -8,8 +8,8 @@ The top of the home screen is the provider panel: logo ([`fixerror-brand-logo`](
 
 * **Announcement.** The [`announce`](headers.md) header, or the permanent [`fixerror-description`](headers.md) text when there is none.
 * **Buttons.** "Account" (`profile-web-page-url`), "Support" (`support-url`) and up to 4 custom buttons from [`fixerror-buttons`](headers.md).
-* **"Subscription ends soon" window.** On the home screen `fixerror-topup-days` days (default 3) before expiry, with a payment button.
-* **"Traffic running out" window.** When remaining traffic drops below `fixerror-traffic-left` (default 10%), with a "Buy traffic" button.
+* **"Subscription ends soon" window.** On the home screen `fixerror-topup-days` days (default 3) before expiry, with the end date and time and a renewal button.
+* **"Traffic running out" window.** When remaining traffic drops below `fixerror-traffic-left` (default 10%), with an "Add traffic" button.
 
 ## News feed
 
@@ -23,7 +23,7 @@ The announcement colour comes from [`fixerror-announce-color`](headers.md), its 
 
 To message everyone, change the `announce` text in your panel. The app checks the subscription in the background every 6 hours. The user gets the new text as a notification even when the app is closed. Tapping the notification opens the announcement button URL.
 
-- The same text is never delivered twice.
+- The same text is never delivered twice. A text where only digits changed (such as a day count) is not treated as new.
 - Text the user already saw in the open app is not delivered either.
 - To remove the announcement, send an empty `announce` or drop the header.
 
@@ -37,10 +37,18 @@ The notification arrives at the next background check, within 6 hours. Android m
 
 From [`subscription-userinfo`](headers.md) the app reminds the user:
 
-- 3 days before expiry, 1 day before, and on the day it ends;
+- 3 days before expiry, 1 day before (with the end date and time), and right after it ends;
 - at 90% traffic used and when traffic runs out.
 
 Each reminder arrives once. Tapping it opens [`fixerror-renew-url`](headers.md) if set.
+
+## When there is no access
+
+If the subscription or traffic has run out, the subscription is disabled or the device limit is reached, the app shows the reason instead of the "Connect" button, with a button that helps: renew, add traffic or open the account.
+
+- A running VPN is not switched off, so traffic never bypasses it. The user gets a notification, and the tile and the permanent VPN notification say there is no access.
+- The app learns this from [`subscription-userinfo`](headers.md) and from stub servers with the address `0.0.0.0` that the panel sends instead of real ones.
+- After renewal the servers come back with the next subscription refresh, or with the "Refresh subscription" button.
 
 ## What to enable
 

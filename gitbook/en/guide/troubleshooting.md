@@ -2,7 +2,7 @@
 
 ## Check these first
 
-1. **Is the subscription active?** The home screen shows the days and traffic left.
+1. **Is the subscription active?** The home screen shows the days and traffic left. When there is no access, the reason replaces the "Connect" button. After renewing, tap "Refresh subscription".
 2. **Is a live server selected?** Open Servers, tap ⚡ and pick a server with green latency.
 3. **Is the subscription fresh?** Tap Settings → Refresh now.
 
